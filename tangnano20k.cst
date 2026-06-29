@@ -1,0 +1,21 @@
+IO_LOC  "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+CLOCK_LOC "clk" BUFG;
+IO_LOC  "key_i" 87;
+IO_PORT "key_i" IO_TYPE=LVCMOS33;
+IO_LOC  "tmds_clk_p"  33;  IO_PORT "tmds_clk_p"  PULL_MODE=NONE;
+IO_LOC  "tmds_clk_n"  34;  IO_PORT "tmds_clk_n"  PULL_MODE=NONE;
+IO_LOC  "tmds_d_p[0]" 35;  IO_PORT "tmds_d_p[0]" PULL_MODE=NONE;
+IO_LOC  "tmds_d_n[0]" 36;  IO_PORT "tmds_d_n[0]" PULL_MODE=NONE;
+IO_LOC  "tmds_d_p[1]" 37;  IO_PORT "tmds_d_p[1]" PULL_MODE=NONE;
+IO_LOC  "tmds_d_n[1]" 38;  IO_PORT "tmds_d_n[1]" PULL_MODE=NONE;
+IO_LOC  "tmds_d_p[2]" 39;  IO_PORT "tmds_d_p[2]" PULL_MODE=NONE;
+IO_LOC  "tmds_d_n[2]" 40;  IO_PORT "tmds_d_n[2]" PULL_MODE=NONE;
+IO_LOC  "led" 15;
+IO_PORT "led" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+// SPI from Raspberry Pi (dupont wires) - same pinout as shader/shaderhdmi projects
+IO_LOC  "spi_sclk" 30;  IO_PORT "spi_sclk" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "spi_mosi" 29;  IO_PORT "spi_mosi" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "spi_cs_n" 27;  IO_PORT "spi_cs_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "spi_miso" 31;  IO_PORT "spi_miso" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
