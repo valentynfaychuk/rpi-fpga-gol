@@ -22,17 +22,23 @@
 - Big **EQTYLAB** text cast in the center every ~60 seconds as a major visual event
 - No automatic full reseeds — the Pi keeps the world from turning into static ash
 
-## Wiring (Pi ↔ Tang Nano 20K)
+## Wiring
+
+**Full detailed map (including tips, pull resistors, and verification) is in [WIRING.md](WIRING.md).**
+
+Quick reference:
 
 | Signal | Pi 40-pin | Dir     | Tang Nano pin |
 |--------|-----------|---------|---------------|
-| MOSI   | 19        | Pi→FPGA | 29            |
-| MISO   | 21        | FPGA→Pi | 31            |
-| SCLK   | 23        | Pi→FPGA | 30            |
-| CS_n   | 24        | Pi→FPGA | 27            |
-| GND    | 25 (or any) | —     | Any GND       |
+| MOSI   | 19        | Pi → FPGA | 29          |
+| MISO   | 21        | FPGA → Pi | 31          |
+| SCLK   | 23        | Pi → FPGA | 30          |
+| CS_n   | 24        | Pi → FPGA | 27          |
+| GND    | 25 (or any) | —       | Any GND     |
 
-+ USB cable (power + common ground + programming).
+**Always** also plug in the USB cable between Pi and Tang Nano (power + JTAG + extra ground path).
+
+See **WIRING.md** for the complete pinout, connection tips, SPI configuration, and troubleshooting.
 
 ## Build & Deploy (on the Raspberry Pi 5)
 
